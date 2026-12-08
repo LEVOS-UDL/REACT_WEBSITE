@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 2,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 3,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 4,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 5,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 6,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 7,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 8,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 9,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    },
+    {
+        "id": 10,
+        "description": "pizza",
+        "difficulty": "medium",
+        "cookingtime": "1 hour",
+        "title": "pizza",
+        "image": "/"
+    }
+]
