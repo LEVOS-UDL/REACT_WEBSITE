@@ -1,3 +1,4 @@
+import Recipegrid from "../Components/Recipegrid"
 
 
 function Homepage(){
@@ -5,6 +6,7 @@ function Homepage(){
         <main>
             <h1>TEMP h1</h1>
             <p>TEMP p</p>
+            <Recipegrid />
         </main>
     )
 }

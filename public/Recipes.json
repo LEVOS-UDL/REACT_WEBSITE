@@ -1,82 +1,82 @@
 [
     {
         "id": 1,
-        "description": "pizza",
-        "difficulty": "medium",
+        "description": "A delicious homemade pizza made simply",
+        "difficulty": "easy",
         "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "title": "Pizza",
+        "image": "/imgs/Pizza.webp"
     },
     {
         "id": 2,
-        "description": "pizza",
+        "description": "A simple pie with simply cheap ingredients",
         "difficulty": "medium",
-        "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "cookingtime": "2 hours",
+        "title": "Apple Pie",
+        "image": "/imgs/pie.jpg"
     },
     {
         "id": 3,
-        "description": "pizza",
-        "difficulty": "medium",
+        "description": "Quick and easy burgers that taste amazing",
+        "difficulty": "easy",
         "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "title": "Burger",
+        "image": "/imgs/Burger.webp"
     },
     {
         "id": 4,
-        "description": "pizza",
+        "description": "A simple to make breakfast to get you started",
         "difficulty": "medium",
         "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "title": "Pancakes",
+        "image": "/imgs/Pancakes.jpg"
     },
     {
         "id": 5,
-        "description": "pizza",
-        "difficulty": "medium",
+        "description": "simple, easy and cheap to make and ready to eat",
+        "difficulty": "easy",
         "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "title": "Steak",
+        "image": "/imgs/Steak.jpg"
     },
     {
         "id": 6,
-        "description": "pizza",
-        "difficulty": "medium",
-        "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "description": "hot wings for the whole family",
+        "difficulty": "hard",
+        "cookingtime": "2 hours",
+        "title": "Spicy Chicken Wings",
+        "image": "/imgs/chicken.jpg"
     },
     {
         "id": 7,
-        "description": "pizza",
-        "difficulty": "medium",
-        "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "description": "A nice treat for a hot summers day",
+        "difficulty": "hard",
+        "cookingtime": "3 hours",
+        "title": "Chocolate Ice Cream",
+        "image": "/imgs/iceCream.jpg"
     },
     {
         "id": 8,
-        "description": "pizza",
-        "difficulty": "medium",
-        "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "description": "A special dish for a special day",
+        "difficulty": "hard",
+        "cookingtime": "2 hours",
+        "title": "Tacos",
+        "image": "/imgs/tacos.webp"
     },
     {
         "id": 9,
-        "description": "pizza",
-        "difficulty": "medium",
-        "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "description": "A hard to make dish but irresistible",
+        "difficulty": "hard",
+        "cookingtime": "2 hours",
+        "title": "Spaghetti",
+        "image": "/imgs/Spaghetti.webp"
     },
     {
         "id": 10,
-        "description": "pizza",
-        "difficulty": "medium",
+        "description": "A simple and versatile dish",
+        "difficulty": "easy",
         "cookingtime": "1 hour",
-        "title": "pizza",
-        "image": "/"
+        "title": "Rice",
+        "image": "/imgs/rice.jpg"
     }
 ]

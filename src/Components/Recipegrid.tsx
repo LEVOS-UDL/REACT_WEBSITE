@@ -1,34 +1,44 @@
-import Recipecard, { type Recipecardprop } from './Recipecard'
+import Recipecard from './Recipecard'
+import { useEffect, useState } from 'react'
+import type { Recipe } from '../Types/Recipes'
 
 function Recipegrid(){
-  const Recipe: Recipecardprop[] = [
-    {
-      id: 1,
-      title: "pizza",
-      description: "Good",
-      difficulty: "medium",
-      cookingtime: "1 hour",
-      image: "/"
-    },
-    {
-      id: 2,
-      title: "hotdog",
-      description: "ok",
-      difficulty: "easy",
-      cookingtime: "30 minutes",
-      image: "/"
-    }
-  ]
+  const [Recipes, setRecipes] = useState<Recipe[]>([]) 
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState('')
 
-  return(
+  useEffect(() => {
+    fetch(`${import.meta.env.BASE_URL}Recipes.json`)
+    .then((Response)=>{
+      if (!Response.ok){
+        throw new Error("RECIPES NOT FOUND")
+      }
+      return Response.json() as Promise<Recipe[]>
+    })
+    .then((data) => {
+      setRecipes(data)
+      setLoading(false)
+    })
+    .catch(() => {
+      setError("cant load recipes")
+      setLoading(false)
+    })
+  }, [])
+
+  if (loading) {
+    return <p>{error}</p>
+  }
+
+  if (Recipes.length === 0) {
+    return <p>no recipes</p>
+  }
+
+  return (
     <div className='Recipe-grid'>
-      {Recipe.map((Recipe)=>(
-        <Recipecard key={Recipe.id}
-        {...Recipe}
-      />
+      {Recipes.map((recipe) => (
+        <Recipecard key={recipe.id} {...recipe} />
       ))}
     </div>
   )
 }
-
 export default Recipegrid

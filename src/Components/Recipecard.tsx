@@ -1,20 +1,23 @@
+import type { Recipe } from "../Types/Recipes"
+import { useNavigate } from "react-router-dom"
+import {useStore} from "../Zustand/Store"
 
-export type Recipecardprop = {
-  id: number
-  title: string
-  description: string
-  cookingtime: string
-  difficulty: string
-  image: string
-}
+type Recipecardprop = Recipe
+
 
 function Recipecard({
+  id,
   title,
   description,
   cookingtime,
   difficulty,
   image,
 }: Recipecardprop){
+  
+  const Navigate = useNavigate()
+  const {StoreId, toggleStore} = useStore()
+  const isStore = StoreId.includes(id)
+
   return(
     <article className="Recipe-card">
       <img src={image} alt="/"/>
@@ -25,7 +28,8 @@ function Recipecard({
           <span>{cookingtime}</span>
           <span>{difficulty}</span>
         </div>
-        <button type="button">view</button>
+        <button onClick={() => Navigate(`/Recipes/${id}`)} type="button">view</button>
+        <button type="button" onClick={() => toggleStore(id)}>{isStore ? "remove" : "add"}</button>
       </div>
     </article>
   )
