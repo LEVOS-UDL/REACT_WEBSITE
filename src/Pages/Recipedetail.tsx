@@ -1,10 +1,11 @@
 import {useEffect, useState} from "react"
 import { useParams } from "react-router-dom"
 import type { Recipe } from "../Types/Recipes"
+import { useNavigate } from "react-router-dom"
 
 function Recipedetail(){
     const {id} = useParams()
-
+    const Navigate = useNavigate()
     const [Recipe, setRecipe] = useState<Recipe | null>(null)
     const [loading, setLoading] = useState(true)
     const [error, setError] = useState("")

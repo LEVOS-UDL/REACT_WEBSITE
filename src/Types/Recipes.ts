@@ -2,7 +2,7 @@ export type Recipe = {
     id: number
     description: string
     difficulty: string
-    cookingtime: number
+    cookingtime: string
     title: string
     image: string
 }

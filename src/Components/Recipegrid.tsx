@@ -1,11 +1,14 @@
 import Recipecard from './Recipecard'
 import { useEffect, useState } from 'react'
 import type { Recipe } from '../Types/Recipes'
+import { useStore } from '../Zustand/Store'
 
 function Recipegrid(){
-  const [Recipes, setRecipes] = useState<Recipe[]>([]) 
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
+  const recipes = useStore((state) => state.recipes)
+  const setRecipes = useStore((state) => state.setRecipes)
+
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}Recipes.json`)
@@ -29,13 +32,13 @@ function Recipegrid(){
     return <p>{error}</p>
   }
 
-  if (Recipes.length === 0) {
+  if (recipes.length === 0) {
     return <p>no recipes</p>
   }
 
   return (
     <div className='Recipe-grid'>
-      {Recipes.map((recipe) => (
+      {recipes.map((recipe) => (
         <Recipecard key={recipe.id} {...recipe} />
       ))}
     </div>

@@ -16,19 +16,13 @@ function App() {
       <Routes>
         <Route path='/Recipes/:id' element={<Recipedetail />} />
         <Route path='/Recipes/:id' element={<Navigation />} />
-        <Route path='/Recipes/:id' element={<Homepage />} />
-        <Route path='/Recipes/:id' element={<Favourites />} />
+        <Route path='/' element={<Homepage />} />
+        <Route path='/Favourites' element={<Favourites />} />
         <Route path='/Recipes/:id' element={<Missing />} />
         <Route path='/Recipes/:id' element={<Login />} />
-        <Route path='/Recipes/:id' element={<Recipeeditor />} />
+        <Route path='/Recipes' element={<Recipeeditor />} />
       </Routes>
       <Navigation />
-      <Homepage />
-      <Favourites />
-      <Login />
-      <Missing />
-      <Recipedetail />
-      <Recipeeditor />
     </HashRouter>
 
   )
