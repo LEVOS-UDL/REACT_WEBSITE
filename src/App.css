@@ -77,4 +77,8 @@ body{
     padding-bottom: 100px;
 }
 
+.login-wrapper{
+    background: blue;
+    color: white;
+}
 

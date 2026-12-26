@@ -7,6 +7,8 @@ import Login from './Pages/Login'
 import Missing from './Pages/Missing'
 import Recipedetail from './Pages/Recipedetail'
 import Recipeeditor from './Pages/Recipeeditor'
+import Collection from './Pages/Collection'
+import ProtectedRoute from './Components/protectedroute';
 
 
 
@@ -19,8 +21,10 @@ function App() {
         <Route path='/' element={<Homepage />} />
         <Route path='/Favourites' element={<Favourites />} />
         <Route path='/Recipes/:id' element={<Missing />} />
-        <Route path='/Recipes/:id' element={<Login />} />
+        <Route path='/Login' element={<Login />} />
         <Route path='/Recipes' element={<Recipeeditor />} />
+        <Route path='/Recipes/edit/:id' element={<Recipeeditor />} />
+        <Route path='/Collection' element={<ProtectedRoute><Collection /></ProtectedRoute>} />
       </Routes>
       <Navigation />
     </HashRouter>

@@ -1,6 +1,7 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import type { Recipe } from "../Types/Recipes"
 import { useStore } from "../Zustand/Store"
+import { useParams } from "react-router-dom"
 
 function Recipeeditor(){
   const [title, setTitle] = useState("")
@@ -10,6 +11,22 @@ function Recipeeditor(){
   const [cookingtime, setCookingtime] = useState("")
   const addRecipe = useStore((state) => state.addRecipe)
   const recipes = useStore((state) => state.recipes)
+  const {id} = useParams()
+
+  useEffect(() => {
+    if (id) {
+      const existingrecipe = recipes.find(recipe => recipe.id === Number(id)
+    )
+
+    if(existingrecipe){
+      setTitle(existingrecipe.title)
+      setDescription(existingrecipe.description)
+      setDifficulty(existingrecipe.difficulty)
+      setCookingtime(existingrecipe.cookingtime)
+      setImage(existingrecipe.image)
+    }
+    }
+  }, [id, recipes])
 
   function submit(event: React.FormEvent<HTMLFormElement>){
     event.preventDefault()

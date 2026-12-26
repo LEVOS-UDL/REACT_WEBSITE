@@ -5,4 +5,5 @@ export type Recipe = {
     cookingtime: string
     title: string
     image: string
+    useradded?: boolean
 }

@@ -9,9 +9,15 @@ type StoreState = {
     deleteRecipe: (id: number) => void
     updateRecipe: (recipe: Recipe) => void
     setRecipes: (recipes: Recipe[]) => void
+    loggedin: boolean
+    login: () => void
+    logout: () => void
 }
 
 export const useStore = create<StoreState>((set)=>({
+    loggedin: false,
+    login: () => set ({loggedin: true}),
+    logout: () => set ({loggedin: false}),
     recipes: [],
     StoreId: [],
     toggleStore: (id) => set((state) => ({
@@ -23,7 +29,7 @@ export const useStore = create<StoreState>((set)=>({
         setRecipes: (recipes) => set({recipes}),
 
         addRecipe: (recipe) => set((state) =>({
-            recipes: [...state.recipes, recipe], 
+            recipes: [...state.recipes, {...recipe, useradded: true}], 
         })),
 
         deleteRecipe: (id) => set((state) => ({
