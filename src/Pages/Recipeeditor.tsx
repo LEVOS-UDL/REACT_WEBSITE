@@ -61,18 +61,18 @@ function Recipeeditor(){
     <section>
       <h1>add recipe</h1>
       <form onSubmit={submit}>
-        <label>RECIPE TITLE</label>
-        <input type="text" value={title} onChange={(event) => setTitle(event.target.value)}></input>
-        <label>DESCRIPTION</label>
-        <textarea value={description} onChange={(event) => setDescription(event.target.value)}></textarea>
+        <label htmlFor="recipe-title">RECIPE TITLE</label>
+        <input type="text" id="recipe-title" value={title} onChange={(event) => setTitle(event.target.value)}></input>
+        <label htmlFor="description">DESCRIPTION</label>
+        <textarea id="description" value={description} onChange={(event) => setDescription(event.target.value)}></textarea>
         <label>DIFFICULTY</label>
         <select value={difficulty} onChange={(event) => setDifficulty(event.target.value)}>
           <option value="easy">easy</option>
           <option value="medium">medium</option>
           <option value="hard">hard</option>
         </select>
-        <label>COOKING TIME</label>
-        <input type="text" value={cookingtime} onChange={(event) => setCookingtime(event.target.value)}></input>
+        <label htmlFor="cooking-time">COOKING TIME</label>
+        <input id="cooking-time" type="text" value={cookingtime} onChange={(event) => setCookingtime(event.target.value)}></input>
         <label>IMAGE</label>
         <input type="text" value={image} onChange={(event) => setImage(event.target.value)}></input>
         <button type="submit">ADD Recipe</button>

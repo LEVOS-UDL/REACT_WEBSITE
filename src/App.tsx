@@ -20,9 +20,9 @@ function App() {
         <Route path='/Recipes/:id' element={<Navigation />} />
         <Route path='/' element={<Homepage />} />
         <Route path='/Favourites' element={<Favourites />} />
-        <Route path='/Recipes/:id' element={<Missing />} />
+        <Route path='*' element={<Missing />} />
         <Route path='/Login' element={<Login />} />
-        <Route path='/Recipes' element={<Recipeeditor />} />
+        <Route path='/Recipes' element={<ProtectedRoute><Recipeeditor /></ProtectedRoute>} />
         <Route path='/Recipes/edit/:id' element={<Recipeeditor />} />
         <Route path='/Collection' element={<ProtectedRoute><Collection /></ProtectedRoute>} />
       </Routes>

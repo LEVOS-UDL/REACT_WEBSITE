@@ -19,7 +19,9 @@ function Recipegrid(){
       return Response.json() as Promise<Recipe[]>
     })
     .then((data) => {
-      setRecipes(data)
+      if(useStore.getState().recipes.length === 0){
+        setRecipes(data)
+      }
       setLoading(false)
     })
     .catch(() => {

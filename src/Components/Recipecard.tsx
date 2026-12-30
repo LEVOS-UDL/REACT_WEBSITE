@@ -20,7 +20,7 @@ function Recipecard({
 
   return(
     <article className="Recipe-card">
-      <img src={image} alt="/"/>
+      <img src={`${import.meta.env.BASE_URL}${image.replace(/^\//,'')}`} alt="/"/>
       <div className="Card-content">
         <h1>{title}</h1>
         <p>{description}</p>
